@@ -61,13 +61,11 @@ class Student:
         print("Average Attendance:", average)
 
 
-# ------------------------
-# Interactive program
-# ------------------------
 
-# Start directly without a dummy
-studentsController = Student("FirstStudentPlaceholder", 0)  # placeholder is immediately overwritten
-Student.allStudents.pop()  # remove the placeholder, we just need the object to call methods
+# Interactive program
+
+studentsController = Student("FirstStudentPlaceholder", 0) 
+Student.allStudents.pop() 
 
 while True:
     print("\n--- Student Attendance System ---")
